@@ -1,3 +1,2 @@
 Welcome to the app wiki!
-
-http://devdocs.magento.com/guides/m1x/install/installer-privileges_after.html
+http://devdocs.magento.com/guides/m1x/install/installing_install.html#install-magento
